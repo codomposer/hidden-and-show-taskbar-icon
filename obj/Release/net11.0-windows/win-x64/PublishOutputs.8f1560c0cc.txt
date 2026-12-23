@@ -1,0 +1,2 @@
+d:\Dev\hiddle-show-icon-taskbar\publish\TaskbarToggler.pdb
+d:\Dev\hiddle-show-icon-taskbar\publish\TaskbarToggler.exe
