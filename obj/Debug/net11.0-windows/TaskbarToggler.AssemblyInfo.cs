@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TaskbarToggler")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a723f31694e7b1f76117a151bd7eca6eedbccf31")]
 [assembly: System.Reflection.AssemblyProductAttribute("TaskbarToggler")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TaskbarToggler")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
